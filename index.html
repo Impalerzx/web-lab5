@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#262238">
+  <title>Виток — интерактивный брендбук</title>
+  <link rel="stylesheet" href="semenov/guide.css">
+  <link rel="stylesheet" href="busurin/studio.css">
+  <script src="semenov/art.js" defer></script>
+  <script src="busurin/studio.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="Виток — наверх"><i class="coil" aria-hidden="true"></i> виток<span>.</span></a>
+      <nav aria-label="Разделы сайта">
+        <a href="#guide">О бренде</a>
+        <a href="#studio">Конструктор</a>
+      </nav>
+      <button class="header-print" type="button" data-print>Сохранить PDF <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="marker"></span> Брендбук студии керамики</p>
+          <h1 id="hero-title">Форма<br>из <em>тишины.</em></h1>
+          <p class="hero-description">«Виток» — студия керамики, где можно замедлиться и сделать что-то своими руками.</p>
+          <a class="pill primary" href="#studio">Попробовать оформление <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art">
+          <div class="hero-art-top"><span>ВИТОК. / КЕРАМИКА</span><span aria-hidden="true">✦</span></div>
+          <canvas width="720" height="540" data-vessel="hero" role="img" aria-label="Стилизованный ребристый глиняный сосуд"></canvas>
+          <div class="hero-art-bottom"><span>Эскиз формы</span><span>ГЛИНА · РУКИ · ВРЕМЯ</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="guide shell" id="guide" aria-labelledby="guide-title">
+      <div class="section-intro">
+        <p class="eyebrow"><span class="marker"></span> О бренде</p>
+        <h2 id="guide-title">Не спешить.<br>Чувствовать форму.</h2>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card"><h3>Для кого</h3><p>Для студентов и молодых горожан, которые хотят провести вечер без экрана и попробовать ремесло с нуля.</p></article>
+        <article class="guide-card"><h3>Зачем мы здесь</h3><p>Помогаем освоиться за гончарным кругом и унести с занятия первую вещь, сделанную своими руками.</p></article>
+        <article class="guide-card"><h3>Как звучим</h3><p>Тепло и спокойно. Говорим коротко, приглашаем попробовать и оставляем место для ошибок.</p><blockquote>«Садись за круг. Начнём с простой формы».</blockquote></article>
+        <article class="guide-card"><h3>Как выглядим</h3><p>Оттенки обожжённой глины, крупный заголовок и свободное поле вокруг формы. В иллюстрациях повторяем линии гончарного круга.</p></article>
+      </div>
+    </section>
+    <section class="studio-section" id="studio" aria-labelledby="studio-title">
+      <div class="shell">
+        <div class="studio-intro">
+          <p class="eyebrow"><span class="marker"></span> Конструктор</p>
+          <h2 id="studio-title">Соберите свой «Виток».</h2>
+          <p>Меняйте текст, палитру и шрифт. Оба макета обновятся сразу.</p>
+        </div>
+        <div class="studio-grid">
+          <form id="brand-form" class="controls">
+            <div class="controls-heading"><h3>Настройки</h3><button type="reset" class="reset">Сбросить</button></div>
+            <label class="field">Название <input name="name" value="Виток" maxlength="28" autocomplete="off"></label>
+            <label class="field">Слоган <input name="slogan" value="Форма из тишины" maxlength="64" autocomplete="off"></label>
+            <fieldset>
+              <legend>Палитра</legend>
+              <div class="presets">
+                <button aria-pressed="true" type="button" data-palette="clay"><i class="swatch-pair" style="--one:#f6ab93;--two:#2b253f"></i>Глина</button>
+                <button aria-pressed="false" type="button" data-palette="sage"><i class="swatch-pair" style="--one:#d6e2ae;--two:#29382d"></i>Шалфей</button>
+                <button aria-pressed="false" type="button" data-palette="ink"><i class="swatch-pair" style="--one:#d3d4ff;--two:#27264b"></i>Сумерки</button>
+              </div>
+              <div class="color-fields">
+                <label>Фон <input type="color" name="paper" value="#f6ab93"></label>
+                <label>Акцент <input type="color" name="ink" value="#2b253f"></label>
+              </div>
+            </fieldset>
+            <label class="field">Шрифт
+              <select name="font">
+                <option value="sans">Arial · гротеск</option>
+                <option value="serif">Georgia · с засечками</option>
+                <option value="mono">Courier New · моноширинный</option>
+              </select>
+            </label>
+            <button type="button" class="pill print-button" data-print>Сохранить брендбук в PDF <span aria-hidden="true">↗</span></button>
+            <p class="print-hint">В окне печати выберите «Сохранить как PDF».</p>
+          </form>
+          <div class="examples" id="examples" aria-label="Предпросмотр макетов">
+            <figure class="example">
+              <figcaption><span>Учебный постер</span></figcaption>
+              <div class="mock poster">
+                <p class="mock-meta">СТУДИЯ КЕРАМИКИ</p>
+                <p class="mock-name" data-name>Виток</p>
+                <canvas width="720" height="540" data-vessel="poster" aria-hidden="true"></canvas>
+                <p class="mock-slogan" data-slogan>Форма из тишины</p>
+              </div>
+            </figure>
+            <figure class="example">
+              <figcaption><span>Карточка для соцсетей</span></figcaption>
+              <div class="mock social">
+                <p class="mock-meta" data-name>Виток</p>
+                <p class="mock-name" data-slogan>Форма из тишины</p>
+                <canvas width="540" height="405" data-vessel="social" aria-hidden="true"></canvas>
+              </div>
+            </figure>
+          </div>
+        </div>
+        <dl class="print-specs">
+          <div><dt>Фон</dt><dd id="print-paper"></dd></div>
+          <div><dt>Акцент</dt><dd id="print-ink"></dd></div>
+          <div><dt>Шрифт</dt><dd id="print-font"></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#top"><i class="coil" aria-hidden="true"></i> виток<span>.</span></a>
+      <p>Учебный проект · Валерий Бусурин и Григорий Семёнов · 3-мд-35</p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
